@@ -10,6 +10,7 @@ always match the live API. Your key stays on your machine and is only sent to th
 SportsEdgePro host it belongs to.
 
 ## Get a key
+An active plan is required (the API key is what unlocks the data; this server contains none).
 Start a 7-day free trial and create a key from your account page:
 - Greyhounds: https://greyhounds.sportsedgepro.co.uk/developer/account
 - Horses: https://horses.sportsedgepro.co.uk/developer/account
@@ -17,9 +18,12 @@ Start a 7-day free trial and create a key from your account page:
 (Greyhound and horse keys are separate. The Basic Bundle gives you both.)
 
 ## Install
+Requires Python 3.10+.
 ```
-pip install .          # from this folder (requires Python 3.10+)
+pip install git+https://github.com/tcdataconsultants/sep-mcp.git
 ```
+or run it without installing (uses [uv](https://docs.astral.sh/uv/)):
+`uvx --from git+https://github.com/tcdataconsultants/sep-mcp.git sep-mcp`
 
 ## Configure
 Set one or both keys; only the sports with a key are exposed.
