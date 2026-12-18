@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sep-mcp"
+version = "0.1.0"
+description = "MCP server for the SportsEdgePro greyhound and horse racing data APIs"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.12,<2", "httpx>=0.27"]
+
+[project.scripts]
+sep-mcp = "sep_mcp.server:main"
+
+[tool.setuptools]
+packages = ["sep_mcp"]
